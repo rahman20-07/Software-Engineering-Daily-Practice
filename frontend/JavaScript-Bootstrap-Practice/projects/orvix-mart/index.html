@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORVIX MART</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.min.css">
+    <link rel="icon" href="./images/Glossy__Shopping_Bag_App_Icon.png">
+
+
+    <style>
+        .light-grayish{
+            background-color: rgb(241, 245, 248);
+        }
+        .dark-navy-blue{
+            background-color: rgb(23, 37, 84);
+        }
+        .product-card {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.15) !important;
+        }
+    </style>
+</head>
+<body class="light-grayish">
+    <header class="dark-navy-blue text-white py-3 mb-4">
+        <div>
+            <h1 class="d-flex justify-content-center fs-1 fw-bold mb-0"><i class="bi bi-shop me-2" ></i>ORVIX MART</h1>
+            <p class="d-flex justify-content-center fs-3 fw-bold mb-0">Smart Shopping</p>
+        </div>
+    </header>
+    <main class="container text-center">
+
+        <!-- Row-1 -->
+        <section class="mb-5">
+            <h2 class="my-sm-4 fw-bold">Electronics Products</h2>
+            <div class="row g-4 justify-content-center">
+                <!-- product-1 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card product-card border-0 p-4 shadow-lg rounded-4 h-100 " >
+                        <h3 class="text-dark fw-bold">Laptop</h3>
+                        <p class="fs-4 ">Price: ₹50,000</p>
+                        <button type="button" class="btn btn-primary w-50 mx-auto mt-auto" onclick="buyProduct('Laptop', 50000)">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- product-2 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card product-card border-0 p-4 shadow-lg rounded-4 h-100">
+                        <h3 class="text-dark fw-bold">Headphones</h3>
+                        <p class="fs-4 ">Price: ₹2,000</p>
+                        <button type="button" class="btn btn-primary w-50 mx-auto mt-auto" onclick="buyProduct('Headphones', 2000)">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- product-3 -->
+                <div class="col-12 col-md-6 col-lg-4 ">
+                    <div class="card product-card border-0 p-4 shadow-lg rounded-4 h-100">
+                        <h3 class="text-dark fw-bold">Bluetooth Speaker</h3>
+                        <p class="fs-4 ">Price: ₹1,500</p>
+                        <button type="button" class="btn btn-primary w-50 mx-auto mt-auto" onclick="buyProduct('Bluetooth Speaker', 1500)">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Row-2 -->
+        <section class="mb-5">
+            <h2 class="my-sm-4 fw-bold">Fashion Products</h2>
+
+            <div class="row mb-4 g-4 justify-content-center">
+                <!-- product-1 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card product-card border-0 p-4 shadow-lg rounded-4 h-100">
+                        <h3 class="text-dark fw-bold">T-Shirt</h3>
+                        <p class="fs-4 ">Price: ₹500</p>
+                        <button type="button" class="btn btn-primary w-50 mx-auto mt-auto" onclick="buyProduct('T-Shirt', 500)">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- product-2 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card product-card border-0 p-4 shadow-lg rounded-4 h-100">
+                        <h3 class="text-dark fw-bold">Jeans</h3>
+                        <p class="fs-4 ">Price: ₹1,200</p>
+                        <button type="button" class="btn btn-primary w-50 mx-auto mt-auto" onclick="buyProduct('Jeans', 1200)">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- product-3 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card product-card border-0 p-4 shadow-lg rounded-4 h-100">
+                        <h3 class="text-dark fw-bold">Shoes</h3>
+                        <p class="fs-4 ">Price: ₹2,000</p>
+                        <button type="button" class="btn btn-primary w-50 mx-auto mt-auto" onclick="buyProduct('Shoes', 2000)">Buy Now</button>
+                    </div>
+                </div>
+            </div>     
+        </section>
+
+
+
+        <!-- Row-3 -->
+        <section class="mb-5">
+            <h2 class="my-sm-4 fw-bold">Home Products</h2>
+            <div class="row mb-4 g-4 justify-content-center">
+                <!-- product-1 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card product-card border-0 p-4 shadow-lg rounded-4 h-100">
+                        <h3 class="text-dark fw-bold">Table Lamp</h3>
+                        <p class="fs-4 ">Price: ₹800</p>
+                        <button type="button" class="btn btn-primary w-50 mx-auto mt-auto" onclick="buyProduct('Table Lamp', 800)">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- product-2 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card product-card border-0 p-4 shadow-lg rounded-4 h-100">
+                        <h3 class="text-dark fw-bold">Wall Clock</h3>
+                        <p class="fs-4 ">Price: ₹700</p>
+                        <button type="button" class="btn btn-primary w-50 mx-auto mt-auto" onclick="buyProduct('Wall Clock', 700)">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- product-3 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card product-card border-0 p-4 shadow-lg rounded-4 h-100">
+                        <h3 class="text-dark fw-bold">Desk Organizer</h3>
+                        <p class="fs-4 ">Price: ₹400</p>
+                        <button type="button" class="btn btn-primary w-50 mx-auto mt-auto" onclick="buyProduct('Desk Organizer', 400)">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer part -->
+    <footer class="container text-center my-5">
+        <h3 class="fw-bold mb-4 fs-2">Welcome to ORVIX MART!</h3>
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-10 col-lg-8">
+                <div id="result" class="bg-white border border-2 border-dark rounded-4 shadow-sm p-4">
+                    <p class="fs-2 mb-0 text-secondary">Here is your Order summary.....</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
