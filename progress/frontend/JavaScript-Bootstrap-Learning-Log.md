@@ -16,4 +16,5 @@ Each entry records the area of practice, the topic covered, and the current comp
 |---|---|---|---|
 | Day 01 | Bootstrap | Responsive layouts, grid system, components, and utility classes through the MediCare Hospital Website | Completed |
 | Day 02 | Bootstrap & JavaScript | Student Result Portal — Bootstrap cards, responsive grid, utility classes, JavaScript events, confirmation dialogs, conditional statements, and DOM manipulation | Completed |
+| Day 03 | Bootstrap & JavaScript | ORVIX MART — Responsive product cards, Bootstrap grid and utilities, quantity validation, order confirmation, conditional statements, and dynamic order summary | Completed |
 
